@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 24 24"
+width="20"
+height="20"
+fill="none"
+stroke="white"
+stroke-width="2">
+
+<circle cx="12" cy="12" r="10"></circle>
+
+<path stroke="none" fill="white"
+d="M8 7L11.5 11.5L8 17H9.8L12.3 13.1L15 17H18L14.3 11.7L17.7 7H15.9L13.5 10.1L11.2 7Z"/>
+
+</svg>
